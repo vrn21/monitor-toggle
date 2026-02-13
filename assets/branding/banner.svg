@@ -1,0 +1,64 @@
+<svg width="1600" height="700" viewBox="0 0 1600 700" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="wallpaper" x1="120" y1="40" x2="1480" y2="660" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0F3C90"/>
+      <stop offset="0.48" stop-color="#3D5BCB"/>
+      <stop offset="1" stop-color="#B53A8A"/>
+    </linearGradient>
+    <radialGradient id="bloomA" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1260 120) rotate(140) scale(380 260)">
+      <stop stop-color="#8FD3FF" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#8FD3FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bloomB" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(420 620) rotate(-22) scale(520 340)">
+      <stop stop-color="#FF8CCF" stop-opacity="0.38"/>
+      <stop offset="1" stop-color="#FF8CCF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.06"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="700" rx="0" fill="url(#wallpaper)"/>
+  <ellipse cx="1260" cy="120" rx="420" ry="280" fill="url(#bloomA)"/>
+  <ellipse cx="420" cy="620" rx="540" ry="360" fill="url(#bloomB)"/>
+
+  <rect x="0" y="0" width="1600" height="42" fill="#FFFFFF" fill-opacity="0.20"/>
+  <circle cx="1512" cy="21" r="6" fill="#F6F7FB" fill-opacity="0.75"/>
+  <circle cx="1540" cy="21" r="6" fill="#F6F7FB" fill-opacity="0.75"/>
+  <circle cx="1568" cy="21" r="6" fill="#F6F7FB" fill-opacity="0.75"/>
+  <text x="40" y="26" font-family="Instrument Sans, Instrumental, SF Pro Display, Segoe UI, sans-serif" font-size="17" font-weight="500" fill="#FDFEFF">Monitor Toggle App</text>
+
+  <rect x="82" y="96" width="1436" height="548" rx="28" fill="url(#glass)" stroke="#FFFFFF" stroke-opacity="0.24"/>
+
+  <text x="140" y="250" font-family="Instrument Sans, Instrumental, SF Pro Display, Segoe UI, sans-serif" font-size="86" font-weight="700" fill="#FFFFFF">Monitor Toggle App</text>
+  <text x="140" y="306" font-family="Instrument Sans, Instrumental, SF Pro Display, Segoe UI, sans-serif" font-size="34" font-weight="500" fill="#EAF1FF">Switch between Extended and Mirror display modes from your menu bar.</text>
+
+  <rect x="140" y="352" width="232" height="50" rx="14" fill="#FFFFFF" fill-opacity="0.14" stroke="#FFFFFF" stroke-opacity="0.42"/>
+  <text x="256" y="384" text-anchor="middle" font-family="Instrument Sans, Instrumental, SF Pro Text, Segoe UI, sans-serif" font-size="21" font-weight="600" fill="#FFFFFF">macOS Utility</text>
+
+  <rect x="140" y="428" width="750" height="46" rx="13" fill="#FFFFFF" fill-opacity="0.11"/>
+  <text x="162" y="458" font-family="Instrument Sans, Instrumental, SF Pro Text, Segoe UI, sans-serif" font-size="22" font-weight="500" fill="#F7F9FF">One-click toggle. Keyboard-friendly. Background-safe.</text>
+
+  <g>
+    <rect x="1008" y="156" width="442" height="330" rx="18" fill="#0B1023" fill-opacity="0.84" stroke="#FFFFFF" stroke-opacity="0.22"/>
+    <rect x="1024" y="172" width="410" height="36" rx="10" fill="#FFFFFF" fill-opacity="0.05"/>
+    <text x="1042" y="196" font-family="Instrument Sans, Instrumental, SF Pro Text, Segoe UI, sans-serif" font-size="15" font-weight="600" fill="#F9FAFF">Monitor Toggle App</text>
+
+    <rect x="1024" y="220" width="410" height="41" rx="10" fill="#FFFFFF" fill-opacity="0.04"/>
+    <text x="1042" y="247" font-family="Instrument Sans, Instrumental, SF Pro Text, Segoe UI, sans-serif" font-size="16" font-weight="500" fill="#EBEEFF">Toggle Display Mode</text>
+
+    <rect x="1024" y="268" width="410" height="41" rx="10" fill="#6E8CFF" fill-opacity="0.25" stroke="#BCD0FF" stroke-opacity="0.55"/>
+    <text x="1042" y="295" font-family="Instrument Sans, Instrumental, SF Pro Text, Segoe UI, sans-serif" font-size="16" font-weight="600" fill="#FDFEFF">Switch to Mirror</text>
+
+    <rect x="1024" y="316" width="410" height="41" rx="10" fill="#FFFFFF" fill-opacity="0.04"/>
+    <text x="1042" y="343" font-family="Instrument Sans, Instrumental, SF Pro Text, Segoe UI, sans-serif" font-size="16" font-weight="500" fill="#EBEEFF">Restore Extended</text>
+
+    <rect x="1024" y="364" width="410" height="41" rx="10" fill="#FFFFFF" fill-opacity="0.04"/>
+    <text x="1042" y="391" font-family="Instrument Sans, Instrumental, SF Pro Text, Segoe UI, sans-serif" font-size="16" font-weight="500" fill="#EBEEFF">Auto-restore when external returns</text>
+
+    <circle cx="1410" cy="383" r="7" fill="#8CE3A2"/>
+  </g>
+
+  <text x="140" y="538" font-family="Instrument Sans, Instrumental, SF Pro Text, Segoe UI, sans-serif" font-size="24" font-weight="500" fill="#E8EDFF">Works for power drops, focus mode, meetings, and any quick layout switch.</text>
+</svg>
